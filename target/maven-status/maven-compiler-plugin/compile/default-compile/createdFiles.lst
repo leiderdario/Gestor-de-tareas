@@ -1,0 +1,4 @@
+com\uc\cartagena\tareas\dominio\Prioridad.class
+com\uc\cartagena\tareas\dominio\Tarea.class
+com\uc\cartagena\tareas\consola\Main.class
+com\uc\cartagena\tareas\servicio\TareaService.class
